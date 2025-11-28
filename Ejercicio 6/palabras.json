@@ -1,0 +1,42 @@
+[
+	{
+		"palabra": "hola",
+		"id": "1",
+		"timestamp": "1764084702917"
+	},
+	{
+		"palabra": "que",
+		"id": "2",
+		"timestamp": "1764092533680"
+	},
+	{
+		"palabra": "tal",
+		"id": "3",
+		"timestamp": "1764338275267"
+	},
+	{
+		"palabra": "como",
+		"id": "4",
+		"timestamp": "1764338292755"
+	},
+	{
+		"palabra": "estas",
+		"id": "5",
+		"timestamp": "1764338421869"
+	},
+	{
+		"palabra": "sanguche de milanesa",
+		"id": "6",
+		"timestamp": "1764340157316"
+	},
+	{
+		"palabra": "empanada",
+		"id": "7",
+		"timestamp": "1764340244607"
+	},
+	{
+		"palabra": "pizza",
+		"id": "8",
+		"timestamp": "1764340265400"
+	}
+]
